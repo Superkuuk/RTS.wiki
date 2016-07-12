@@ -1,7 +1,9 @@
 # Install the server for OS X
 We need Node.js for the server. With node we can run a javascript server which is handy, because we need some real time action! Therefore we also need Socket.io. A library for node.js to use web sockets for a real-time connection between the client and the server. At last we use express as our framework for node.js. I'm using Homebrew on Mac to install node.js and then I use the Node Package Manager (NPM) to install express and socket.io.
 
-Install Homebrew:
+Let's see how it's done!
+
+Start by install Homebrew via the terminal:
 http://brew.sh
 
     /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
