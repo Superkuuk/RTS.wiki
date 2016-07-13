@@ -30,6 +30,10 @@ And finish with installing express in the directory:
 Install Socket.io
 
     npm install socket.io
+Happa that was another dependency! Now we need Passport.
+
+    npm install passport
+    npm install passport-local
 Now we can run the Node.js server with the following command:
 
     node app.js
