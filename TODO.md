@@ -1,7 +1,11 @@
 Here is a list of all features currently planned to implement:
 * MySQL, Security and accounts for personal score's etc.
-* The game itself :)
+* Historical, with bows and swords!
 * Seasons, with effects per season. (for example faster growth times in spring)
 * ?? Anchor points in the middle of the building instead of top left corner. (using margins) ??
-* Veteran's are stronger
+* Veterans are stronger
+* Upgrade veterans to generals, which have a bonus.
+* Politics
+* Advanced tech-tree
+* Scientists research in areas and have a chance of researching something interesting (need upkeep)
 * Much more!
