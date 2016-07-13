@@ -24,16 +24,9 @@ Then start installing express into the new directory:
 
     npm init
 Follow the steps in the terminal. Use app.js as the name and use the correct github repository.
-And finish with installing express in the directory:
+And finish with installing all the dependencies. Make sure that you have updated the package.json with the file from this gitHub.
 
-    npm install express --save
-Install Socket.io
-
-    npm install socket.io
-Happa that was another dependency! Now we need Passport.
-
-    npm install passport
-    npm install passport-local
+    npm install
 Now we can run the Node.js server with the following command:
 
     node app.js
